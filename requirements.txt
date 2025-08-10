@@ -1,0 +1,3 @@
+# For legacy scripts and installers; the package is defined in pyproject.toml
+rumps==0.4.0
+psutil==5.9.5

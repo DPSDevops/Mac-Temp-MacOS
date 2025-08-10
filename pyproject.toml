@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tempmonitor-pro"
+version = "1.0.0"
+description = "Temperature Monitor Pro - macOS menu bar temperature and system monitor"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Temperature Monitor Pro" }]
+keywords = ["macos", "temperature", "menu bar", "rumps", "monitor"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+]
+dependencies = [
+  "rumps==0.4.0",
+  "psutil==5.9.5",
+]
+
+[project.scripts]
+tempmonitor = "tempmonitor.cli:main"
+
+[tool.setuptools]
+packages = ["tempmonitor"]
+
+
